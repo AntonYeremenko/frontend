@@ -1,0 +1,67 @@
+body {
+	background-image: url("img/background_attr_wiki.jpg");
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+}
+
+a:hover {
+  color: red;
+}
+
+a{
+	color: yellow;
+}
+
+#content {
+	width:97%;
+	padding:25px;
+	background-color: rgba(128, 128, 128, 0.8);
+}
+
+#main {
+	padding:15px;
+}
+
+#picture_reef {
+	width:40%;
+	height:30%;
+	float:right;
+	padding:20px;
+}
+
+#description {
+	width: 70%;
+}
+
+.great {
+	width:200px;
+	height:200px;
+}
+
+.col {
+	float:left;
+	width:30%;
+	padding:10px;
+}
+
+.row {
+	width:60%;
+}
+
+#map {
+	width:90%;
+	height:70%;
+	padding:10px;
+}
+
+#loot {
+	width:20%;
+	height:20%;
+}
+
+#lootimg {
+	width:40%;
+	height:40%;
+	float:right;
+}

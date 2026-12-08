@@ -1,0 +1,30 @@
+body {
+	background-image: url("img/background_attr_wiki.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+a:hover {
+  color: red;
+}
+
+a{
+	color: yellow;
+}
+
+#content {
+	background-color: rgba(128, 128, 128, 0.75);
+	width:97%;
+	padding:25px;
+}
+
+#description {
+	width: 65%;
+}
+
+#picture {
+	width:30%;
+	height:20%;
+	float:right;
+	padding:20px;
+}
